@@ -1,1 +1,91 @@
-橋
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>橋 | Profile</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin: 0;
+            letter-spacing: 5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #00ffff;
+            margin-top: 10px;
+        }
+
+        .line {
+            width: 60px;
+            height: 4px;
+            background: #00ffff;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            border: 2px solid #00ffff;
+            border-radius: 30px;
+            color: #00ffff;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00ffff;
+            color: black;
+            box-shadow: 0 0 15px #00ffff;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>橋</h1>
+        <div class="subtitle">Self Introduction</div>
+        <div class="line"></div>
+        <p>
+            はじめまして、橋です。<br>
+            新しいことに挑戦するのが好きです。<br>
+            シンプルだけど、強く印象に残る存在を目指しています。
+        </p>
+        <a href="#" class="btn">More</a>
+    </div>
+</body>
+</html>
